@@ -24,7 +24,6 @@ filterButtons.forEach((button) => {
       }
     });
 
-    // Show empty state if no projects found
     noProjects.style.display = visibleProjects === 0 ? "block" : "none";
   });
 });
@@ -44,7 +43,6 @@ menuToggle.addEventListener("click", () => {
   menuToggle.setAttribute("aria-expanded", isOpen);
 });
 
-// Close menu when clicking a link
 navLinks.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
